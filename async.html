@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <noscript><meta http-equiv="refresh" content="0; url=https://dfwgv.tail04a999.ts.net/"></noscript>
+    <!-- What a pasted link shows (Discord, Facebook and text messages read this without going anywhere). -->
+    <title>DFWGV Async - DFW Gaming Village</title>
+    <meta name="description" content="Play board games online with DFW Gaming Village, at your own pace. Take your turn when you have a minute, on your phone or computer.">
+    <meta property="og:title" content="DFWGV Async: play board games with us online">
+    <meta property="og:description" content="Board games at your own pace with DFW Gaming Village. Take your turn when you have a minute, on your phone or computer.">
+    <meta property="og:image" content="https://www.dfwgamingvillage.com/images/async/share.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:url" content="https://www.dfwgamingvillage.com/async">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="DFW Gaming Village">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://www.dfwgamingvillage.com/images/async/share.jpg">
+    <link rel="icon" href="favicon.ico">
+    <style>
+        html { background: #0a0a0e; }
+        /* Only seen if the forward hasn't worked within two seconds. */
+        p { animation: late 0s 2s forwards; color: #c8c8d0; font: 16px/1.6 Arial, Helvetica, sans-serif; margin: 30vh 20px 0; text-align: center; visibility: hidden; }
+        a { color: #f5c542; }
+        @keyframes late { to { visibility: visible; } }
+    </style>
+</head>
+<body>
+    <p><a href="https://dfwgv.tail04a999.ts.net/">Open DFWGV Async</a></p>
+    <script>
+        // dfwgamingvillage.com/async goes straight to DFWGV Async, and ?room=ABCD straight to that table.
+        // (At the end of the page: the browser reads no further once it has been sent on, and the link above must be there.)
+        // If the games ever move to another address, change it here, in the noscript line and in the link above.
+        (function () {
+            var room = (new URLSearchParams(location.search).get("room") || "").toUpperCase();
+            location.replace("https://dfwgv.tail04a999.ts.net/" + (/^[A-Z]{4}$/.test(room) ? "?room=" + room : ""));
+        })();
+    </script>
+</body>
+</html>
